@@ -1,0 +1,1 @@
+func main(char argc, u8 argv[]) -> u8 {}

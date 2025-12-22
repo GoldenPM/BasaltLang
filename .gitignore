@@ -1,0 +1,7 @@
+#Directories
+build/*
+.idea/*
+.vscode/*
+
+#Specific Files
+.aiignore

@@ -1,0 +1,46 @@
+u8 test = 0; // 8-bit unsigned numeric value, default initialization is at 0
+u16 test = 0; // 16-bit unsigned numeric value, default initialization is at 0
+u32 test = 0; // 32-bit unsigned numeric value, default initialization is at 0
+u64 test = 0; // 64-bit unsigned numeric value, default initialization is at 0
+
+u8 test[1]; // 8-bit unsigned array that has a size of 1
+u16 test[1]; // 16-bit unsigned array that has a size of 1
+u32 test[1]; // 32-bit unsigned array that has a size of 1
+u64 test[1]; // 64-bit unsigned array that has a size of 1
+
+i8 test = 0; // 8-bit signed numeric value, default initialization is at 0
+i16 test = 0; // 16-bit signed numeric value, default initialization is at 0
+i32 test = 0; // 32-bit signed numeric value, default initialization is at 0
+i64 test = 0; // 64-bit signed numeric value, default initialization is at 0
+
+i8 test[1]; // 8-bit signed array that has a size of 1
+i16 test[1]; // 16-bit signed array that has a size of 1
+i32 test[1]; // 32-bit signed array that has a size of 1
+i64 test[1]; // 64-bit signed array that has a size of 1
+
+float test = 0.0; // 64-bit floating point value.
+
+ptr<u8> test; // creates an 8-bit pointer called test. Pointers are memory addresses. You can make a pointer to anything, functions, variables, structs, etc.
+
+bool test = 0; // 1-bit unsigned value, can also be expressed as true or false
+
+char test = 'a' // a character can be anything in the UTF-8 standard, may add UTF-16 at a later date, if the character is an ascii character then the char will be 8-bits, if it is UTF-8, then the bit width will be whatever the bitwidth is for that character
+char test[1]; // each character is 8-bits, an array of 8-bit characters
+
+str test = "Hello World"; // a string is basically a character array, the end is null terminated with \0, may think of terminating in a different way
+str test[1]; // an array of strings, each given character is 8-bits
+
+ienum test {}; // can be used to make an incremental value type, the default value for the first value is 0 and increments upwards, is signed
+
+uenum test {}; // can be used to make an incremental value type, the default value for the first value is 0 and increments upwards, is unsigned
+
+pub func test() -> i8 {}; // creates a function called test with a return type of i8 that is public
+
+pub // keyword that denotes whether something is public, variables, functions, structs, enums, etc. are private by default and can only be accessed from within the file they were declared
+struct // keyword that allows the user to create custom types, private by default
+func // keyword that allows the creation of a function, private by default
+ret 0; // keyword that returns from a function a given value, in this case 0
+import test; // imports a module called test
+module test; // tells the compiler that the file is a module called test, modules can be imported the moment they are made, better than header files because fuck header files, just drop a module into your project and call it a day
+&test; // is a reference to the variable test
+
